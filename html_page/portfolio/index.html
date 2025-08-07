@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viji | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container">
+      <img src="assets/profile.png" alt="Profile" class="profile-img" />
+      <h1 class="fade-in">Hi, I'm <span>Viji</span></h1>
+      <p class="fade-in delay">Creative Frontend Developer</p>
+      <a href="#projects" class="btn fade-in delay2">View My Work</a>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="section fade-up">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I’m a passionate frontend developer who loves building sleek and animated user experiences with HTML, CSS, and JavaScript. I aim to make web apps that are both functional and beautiful.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section fade-up">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React (Basic)</span>
+        <span>Git & GitHub</span>
+        <span>Responsive Design</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section fade-up">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <div class="card">
+          <img src="assets/project1.jpg" alt="Project 1" />
+          <div class="card-body">
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio with animations and scroll effects.</p>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="assets/project2.png" alt="Project 2" />
+          <div class="card-body">
+            <h3>Weather App</h3>
+            <p>Simple JS app that shows weather based on your location.</p>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+        <!-- Add more cards -->
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section fade-up">
+    <div class="container">
+      <h2>Contact</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CopyRight</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Tutorial</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    .slide {
+      display: none;
+      height: 100vh;
+      padding: 60px;
+      transition: all 0.5s ease-in-out;
+    }
+
+    .slide.active {
+      display: block;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateX(100px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    h1 {
+      font-size: 3.5em;
+      margin-bottom: 25px;
+      color: #0077cc;
+    }
+
+    h2 {
+      margin-top: 30px;
+      font-size: 2em;
+    }
+
+    p, ul, ol, table {
+      margin-top: 20px;
+      line-height: 1.8;
+      font-size: 1.7em;
+    }
+
+    ul li, ol li {
+      margin-top: 10px;
+    }
+
+    .navigation {
+      position: fixed;
+      bottom: 40px;
+      right: 40px;
+      z-index: 1000;
+    }
+
+    .navigation button {
+      padding: 20px 30px;
+      margin-left: 20px;
+      background-color: #0077cc;
+      border: none;
+      color: white;
+      border-radius: 12px;
+      font-size: 1.5em;
+      cursor: pointer;
+    }
+
+    .code-block {
+      background: #eaeaea;
+      padding: 20px;
+      border-radius: 8px;
+      font-family: monospace;
+      margin-top: 20px;
+      font-size: 1.5em;
+      white-space: pre-wrap;
+    }
+
+    iframe, video, img {
+      margin-top: 25px;
+      max-width: 100%;
+    }
+
+    table {
+      border-collapse: collapse;
+      font-size: 1.6em;
+    }
+
+    table, th, td {
+      border: 2px solid #333;
+      padding: 12px 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slides Start -->
+
+  <div class="slide active">
+    <h1>HTML Presentation</h1>
+    <h2>Welcome Future Web Developers!</h2>
+    <p>This presentation will walk you through the fundamentals of HTML—presented with HTML itself!</p>
+    <p>Use the navigation below to go through each slide.</p>
+  </div>
+
+  <div class="slide">
+  <h1>Essential VS Code Extensions</h1>
+  <ul>
+    <li><strong>1. Live Server</strong><br>
+      Launch a local development server with live reload support for HTML/CSS/JS.
+    </li>
+
+    <li><strong>2. Prettier – Code Formatter</strong><br>
+      Automatically formats your code for consistent styling.
+    </li>
+
+    <li><strong>3. ESLint</strong><br>
+      Identifies and fixes problems in your JavaScript code.
+    </li>
+
+    <li><strong>4. HTML CSS Support</strong><br>
+      Provides autocomplete and hover features for CSS classes in HTML files.
+    </li>
+
+    <li><strong>5. Auto Rename Tag</strong><br>
+      Automatically renames paired HTML/XML tags.
+    </li>
+
+    <li><strong>6. IntelliSense for CSS Class Names</strong><br>
+      Autocompletes class names from your linked CSS files.
+    </li>
+
+    <li><strong>7. Color Highlight</strong><br>
+      Highlights color codes (like `#FF5733`, `rgb(255, 0, 0)`) in your code.
+    </li>
+
+    <li><strong>8. Path Intellisense</strong><br>
+      Autocompletes filenames and paths as you type.
+    </li>
+
+    <li><strong>9. JavaScript (ES6) code snippets</strong><br>
+      Provides ES6+ JavaScript code snippets.
+    </li>
+
+    <li><strong>10. Live Sass Compiler</strong><br>
+      Compiles SCSS/SASS files to CSS automatically.
+    </li>
+  </ul>
+  <p style="margin-top: 20px; font-size: 1.2em;"><strong>Tip:</strong> All available in the <a href="https://marketplace.visualstudio.com/vscode" target="_blank">VS Code Marketplace</a>.</p>
+ </div>
+
+
+
+  <div class="slide">
+    <h1>Headers & Paragraphs</h1>
+    <p><strong>Headers:</strong> <code>&lt;h1&gt; to &lt;h6&gt;</code></p>
+    <p><strong>Paragraph:</strong> <code>&lt;p&gt;Your text&lt;/p&gt;</code></p>
+    <div class="code-block">
+&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt; Heading 2 &lt;/h2&gt;
+&lt;h3&gt; Heading 3 &lt;/h3&gt;
+&lt;h4&gt; Heading 4 &lt;/h4&gt;
+&lt;h5&gt; Heading 5 &lt;/h5&gt;
+&lt;h6&gt; Heading 6 &lt;/h6&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>Structuring Text</h1>
+    <p>Common text elements:</p>
+    <ul>
+      <li><code>&lt;strong&gt;</code> – Bold text</li>
+      <li><code>&lt;em&gt;</code> – Italic text</li>
+      <li><code>&lt;br&gt;</code> – Line break</li>
+    </ul>
+    <div class="code-block">
+&lt;p&gt;This is &lt;strong&gt;bold&lt;/strong&gt; and &lt;em&gt;italic&lt;/em&gt; text.&lt;/p&gt;
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>Text Formatting</h1>
+    <ul>
+      <li><code>&lt;b&gt;</code> – Bold (no emphasis)</li>
+      <li><code>&lt;i&gt;</code> – Italic (no emphasis)</li>
+      <li><code>&lt;mark&gt;</code> – Highlighted text</li>
+      <li><code>&lt;code&gt;</code> – Inline code</li>
+    </ul>
+    <div class="code-block">
+&lt;p&gt;&lt;mark&gt;Important&lt;/mark&gt; HTML code: &lt;code&gt;&lt;div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/p&gt;
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>Lists</h1>
+    <p>Two types of lists:</p>
+    <ul>
+      <li><strong>Ordered:</strong> <code>&lt;ol&gt;&lt;li&gt;&lt;/li&gt;&lt;/ol&gt;</code></li>
+      <li><strong>Unordered:</strong> <code>&lt;ul&gt;&lt;li&gt;&lt;/li&gt;&lt;/ul&gt;</code></li>
+    </ul>
+    <div class="code-block">
+&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+&lt;/ul&gt;
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>Images</h1>
+    <p>Use <code>&lt;img&gt;</code> to embed images.</p>
+    <div class="code-block">
+&lt;img src="https://via.placeholder.com/250" alt="Sample"&gt;
+&lt;img src="wallpaper-photo" alt="Sample"&gt;
+    </div>
+    <img src="wallpaper-photo.jpeg" alt="Sample Image">
+  </div>
+
+  <div class="slide">
+    <h1>Hyperlinks</h1>
+    <p>Use <code>&lt;a href="URL"&gt;Text&lt;/a&gt;</code></p>
+    <div class="code-block">
+&lt;a href="https://google.com"&gt;Go to Google&lt;/a&gt;
+    </div>
+    <a href="https://google.com" target="_blank" style="font-size: 1.7em;">Go to Google</a>
+  </div>
+
+  <div class="slide">
+    <h1>Tables</h1>
+    <p>Use <code>&lt;table&gt;</code> to display tabular data.</p>
+    <div class="code-block">
+&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+    </div>
+    <table>
+      <tr><th>Name</th><th>Age</th></tr>
+      <tr><td>Alice</td><td>25</td></tr>
+    </table>
+  </div>
+
+  <div class="slide">
+    <h1>Iframes</h1>
+    <p>Embed websites, maps, or PDFs.</p>
+    <div class="code-block">
+&lt;iframe src="https://www.example.com" width="400" height="200"&gt;&lt;/iframe&gt;
+    </div>
+    <iframe src="wallpaper-photo.jpeg" width="600" height="300"></iframe>
+  </div>
+
+  <div class="slide">
+    <h1>Videos</h1>
+    <p>Embed videos using <code>&lt;video&gt;</code>.</p>
+    <div class="code-block">
+&lt;video width="500" controls&gt;
+  &lt;source src="sample.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+    </div>
+    <video width="500" controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="slide">
+    <h1>Anchor Tags</h1>
+    <p>Create jump links within the same page.</p>
+    <div class="code-block">
+&lt;a href="#section1"&gt;Jump to Section&lt;/a&gt;
+&lt;div id="section1"&gt;Target Section&lt;/div&gt;
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>Divs</h1>
+    <p><code>&lt;div&gt;</code> is a generic block-level container.</p>
+    <div class="code-block">
+&lt;div style="border: 1px solid black; padding: 10px;"&gt;
+  This is inside a div.
+&lt;/div&gt;
+    </div>
+    <div style="border: 2px dashed black; padding: 20px; margin-top: 20px; font-size: 1.6em;">
+      This is inside a div.
+    </div>
+  </div>
+
+  <div class="slide">
+    <h1>The End 🎉</h1>
+    <p>Thank you for joining!</p>
+    <p>Now go build amazing websites!</p>
+  </div>
+
+  <!-- Navigation -->
+  <div class="navigation">
+    <button onclick="prevSlide()">⟵ Previous</button>
+    <button onclick="nextSlide()">Next ⟶</button>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+    }
+
+    function nextSlide() {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }
+
+    function prevSlide() {
+      current = (current - 1 + slides.length) % slides.length;
+      showSlide(current);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+  </script>
+</body>
+</html>
